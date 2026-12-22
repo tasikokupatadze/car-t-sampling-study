@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.gz
+*.h5ad
+*.npy
+*.npz
+*.csv
+*.tsv
+*.ipynb
+*.zip
+*.pdf
+.env*
+.venv*/
+mapping_inputs/
+geo/
+CAR_T_study/
